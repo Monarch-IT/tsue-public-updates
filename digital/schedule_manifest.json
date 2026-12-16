@@ -1,29 +1,13 @@
 {
   "schema_version": "2.1.0",
   "app": "TSUE Digital Economy & Mobile Ecosystem",
+  "source": "https://riat-tsue.onrender.com/api/timetable/all",
   "timetable_version_id": "94",
-  "updated_at": "2026-12-16T10:02:18.545Z",
-  "timestamp": 1797415338545,
-  "sha256": "1cd2d56653583ccfaf8f6d44be57d12bb284c864d2ba4b76de8539e373437cf9",
-  "prev_sha256": "831008bb0d217dd38e3f84874a0754c8396a5d8d1c0adab0b9a6f1e22a700e43",
-  "size_bytes": 3610198,
-  "total_groups": 1547,
-  "total_cards": 13672,
-  "last_diff_count": 6,
-  "changed_groups_count": 3,
-  "remote_endpoints": {
-    "schedule_json": "https://raw.githubusercontent.com/Monarch-IT/TSUE-Ecosystem/main/data/edupage_schedule.json",
-    "schedule_js": "https://raw.githubusercontent.com/Monarch-IT/TSUE-Ecosystem/main/js/edupage_data.js",
-    "manifest_json": "https://raw.githubusercontent.com/Monarch-IT/TSUE-Ecosystem/main/data/schedule_manifest.json",
-    "diff_json": "https://raw.githubusercontent.com/Monarch-IT/TSUE-Ecosystem/main/data/schedule_diff.json"
-  },
-  "sync_policy": {
-    "cron_nightly_runs": [
-      "00:00",
-      "02:00",
-      "04:00"
-    ],
-    "timezone": "Asia/Tashkent",
-    "cache_ttl_seconds": 3600
-  }
+  "backend_updated_at": "2026-12-16T19:32:51.277596830+00:00",
+  "updated_at": "2026-12-16T19:46:56.581Z",
+  "timestamp": 1797450416581,
+  "sha256": "6792018d8d124705df57adc59f8085a31da734ae67d18f93cc8fc3f4dc6b69b5",
+  "size_bytes": 3173453,
+  "total_groups": 1571,
+  "total_cards": 25144
 }
