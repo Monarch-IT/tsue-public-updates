@@ -3,11 +3,11 @@
   "app": "TSUE Digital Economy & Mobile Ecosystem",
   "source": "https://riat-tsue.onrender.com/api/timetable/all",
   "timetable_version_id": "94",
-  "backend_updated_at": "2026-12-22T09:04:11.061742340+00:00",
-  "updated_at": "2026-12-22T09:04:12.944Z",
-  "timestamp": 1797930252944,
-  "sha256": "ed44cd95c620b8ecfa6668bb06a997f8dda640da5168d5cdc3c31b1ee50a5d92",
-  "size_bytes": 3156162,
+  "backend_updated_at": "2026-12-23T10:18:46.751133538+00:00",
+  "updated_at": "2026-12-23T10:18:51.611Z",
+  "timestamp": 1798021131611,
+  "sha256": "065c82645e7ff61e5f9fc67c7ca61b834b05e2644df843d60a0937ca74a31840",
+  "size_bytes": 3167732,
   "total_groups": 1571,
-  "total_cards": 25000
+  "total_cards": 25101
 }
